@@ -48,13 +48,13 @@ proxy.module           bucket     OK         28634
         sha1 76d13e39d5be
     手工规则 0 条（源: build/buckets/proxy.py）
 
-reject.module          bucket     OK        197076
-    adguard   域名=195154 规则=0 丢弃关键词=0 跳过=2226
+reject.module          bucket     OK        197430
+    adguard   域名=195507 规则=0 丢弃关键词=0 跳过=2226
         https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_15_DnsFilter/filter.txt
-        sha1 834ad0d1140a
-    plain     域名=3566 规则=0 丢弃关键词=0 跳过=0
+        sha1 75fd568b1a87
+    plain     域名=3569 规则=0 丢弃关键词=0 跳过=0
         https://pgl.yoyo.org/adservers/serverlist.php?hostformat=nohtml&showintro=0
-        sha1 7b1da16a8588
+        sha1 c6f299c42c0e
     手工规则 0 条（源: build/buckets/reject.py）
 
 main.conf              conf       OK            72
