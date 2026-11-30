@@ -1,5 +1,5 @@
 #!name=代理
-#!desc=自动聚合 | 策略 PROXY | 规则 28634 条 | 更新 2026-11-29 | 明细见 dist/report.txt
+#!desc=自动聚合 | 策略 PROXY | 规则 28635 条 | 更新 2026-11-30 | 明细见 dist/report.txt
 #!category=分流
 
 [Rule]
@@ -21931,6 +21931,7 @@ DOMAIN-SUFFIX,sngb.ru,PROXY
 DOMAIN-SUFFIX,snjulebu.com,PROXY
 DOMAIN-SUFFIX,snk-corp.co.jp,PROXY
 DOMAIN-SUFFIX,snk-corp.info,PROXY
+DOMAIN-SUFFIX,snkesports.com,PROXY
 DOMAIN-SUFFIX,snkplaymore.info,PROXY
 DOMAIN-SUFFIX,snmc.io,PROXY
 DOMAIN-SUFFIX,snow.me,PROXY
