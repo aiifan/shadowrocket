@@ -1,5 +1,5 @@
 #!name=代理
-#!desc=自动聚合 | 策略 PROXY | 规则 28634 条 | 更新 2026-12-03 | 明细见 dist/report.txt
+#!desc=自动聚合 | 策略 PROXY | 规则 28635 条 | 更新 2026-12-04 | 明细见 dist/report.txt
 #!category=分流
 
 [Rule]
@@ -18930,6 +18930,7 @@ DOMAIN-SUFFIX,paysitesreviews.net,PROXY
 DOMAIN-SUFFIX,paywb.com,PROXY
 DOMAIN-SUFFIX,paywb.ru,PROXY
 DOMAIN-SUFFIX,payypal.com,PROXY
+DOMAIN-SUFFIX,payzonaecom.com,PROXY
 DOMAIN-SUFFIX,pbabes.com,PROXY
 DOMAIN-SUFFIX,pbjar1205.pro,PROXY
 DOMAIN-SUFFIX,pbs.org,PROXY
