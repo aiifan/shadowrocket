@@ -1,5 +1,5 @@
 #!name=代理
-#!desc=自动聚合 | 策略 PROXY | 规则 28635 条 | 更新 2026-12-04 | 明细见 dist/report.txt
+#!desc=自动聚合 | 策略 PROXY | 规则 28640 条 | 更新 2026-12-05 | 明细见 dist/report.txt
 #!category=分流
 
 [Rule]
@@ -18445,6 +18445,7 @@ DOMAIN-SUFFIX,openai.com,PROXY
 DOMAIN-SUFFIX,openai.org,PROXY
 DOMAIN-SUFFIX,openaiapi-site.azureedge.net,PROXY
 DOMAIN-SUFFIX,openaicom.imgix.net,PROXY
+DOMAIN-SUFFIX,openaimerge.com,PROXY
 DOMAIN-SUFFIX,openamt.com,PROXY
 DOMAIN-SUFFIX,openapiplatform.com,PROXY
 DOMAIN-SUFFIX,openapiservice.com,PROXY
@@ -20095,6 +20096,7 @@ DOMAIN-SUFFIX,qcmod.xyz,PROXY
 DOMAIN-SUFFIX,qcomgeo2.com,PROXY
 DOMAIN-SUFFIX,qctconnect.com,PROXY
 DOMAIN-SUFFIX,qdiehzz7.me,PROXY
+DOMAIN-SUFFIX,qgcmz.com,PROXY
 DOMAIN-SUFFIX,qgirl.com.tw,PROXY
 DOMAIN-SUFFIX,qi-gong.me,PROXY
 DOMAIN-SUFFIX,qianbai.tw,PROXY
@@ -21162,6 +21164,7 @@ DOMAIN-SUFFIX,seaporn.org,PROXY
 DOMAIN-SUFFIX,search.aol.com,PROXY
 DOMAIN-SUFFIX,search.com,PROXY
 DOMAIN-SUFFIX,search.xxx,PROXY
+DOMAIN-SUFFIX,searchgpt.com,PROXY
 DOMAIN-SUFFIX,searchlightpictures.com,PROXY
 DOMAIN-SUFFIX,searx.me,PROXY
 DOMAIN-SUFFIX,seasidestory.tokyo,PROXY
@@ -25340,6 +25343,7 @@ DOMAIN-SUFFIX,waa.tw,PROXY
 DOMAIN-SUFFIX,waccas.com,PROXY
 DOMAIN-SUFFIX,wadax.ne.jp,PROXY
 DOMAIN-SUFFIX,waffle1999.com,PROXY
+DOMAIN-SUFFIX,waifulabs.com,PROXY
 DOMAIN-SUFFIX,waildberies.ru,PROXY
 DOMAIN-SUFFIX,wainao.me,PROXY
 DOMAIN-SUFFIX,waisongcha.com,PROXY
@@ -26320,6 +26324,7 @@ DOMAIN-SUFFIX,xn--r8jwklh769hk43amcfoyl3z3a.com,PROXY
 DOMAIN-SUFFIX,xn--ruq8a011kt6y.xn--hxt814e,PROXY
 DOMAIN-SUFFIX,xn--sgt856gbjl.cc,PROXY
 DOMAIN-SUFFIX,xn--sjqr38j.com,PROXY
+DOMAIN-SUFFIX,xn--tiq30f9x7a5ym3tz.com,PROXY
 DOMAIN-SUFFIX,xn--tkry91n.com,PROXY
 DOMAIN-SUFFIX,xn--u2u927b.com,PROXY
 DOMAIN-SUFFIX,xn--ubt498knmf.com,PROXY
