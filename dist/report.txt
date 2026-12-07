@@ -3,10 +3,10 @@
 说明: 本文件不含时间戳，上游无变化时重复构建逐字节相同。
 
 ---- 产物清单 ----
-direct.module          bucket     OK        110142
-    v2fly     域名=0 规则=110116 丢弃关键词=0 跳过=57
+direct.module          bucket     OK        109458
+    v2fly     域名=0 规则=109432 丢弃关键词=0 跳过=57
         https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/direct-list.txt
-        sha1 3a29956cf119
+        sha1 a5637229764a
     v2fly     域名=0 规则=165 丢弃关键词=0 跳过=0
         https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/apple-cn.txt
         sha1 f7857c840792
@@ -48,13 +48,13 @@ proxy.module           bucket     OK         28646
         sha1 76d13e39d5be
     手工规则 0 条（源: build/buckets/proxy.py）
 
-reject.module          bucket     OK        201417
-    adguard   域名=199482 规则=0 丢弃关键词=0 跳过=2225
+reject.module          bucket     OK        201805
+    adguard   域名=199869 规则=0 丢弃关键词=0 跳过=2225
         https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_15_DnsFilter/filter.txt
-        sha1 82dcb1a3ebb5
-    plain     域名=3578 规则=0 丢弃关键词=0 跳过=0
+        sha1 976516f6aec4
+    plain     域名=3579 规则=0 丢弃关键词=0 跳过=0
         https://pgl.yoyo.org/adservers/serverlist.php?hostformat=nohtml&showintro=0
-        sha1 107807a43661
+        sha1 0794a70ae246
     手工规则 0 条（源: build/buckets/reject.py）
 
 main.conf              conf       OK            72
@@ -63,7 +63,7 @@ main.conf              conf       OK            72
     proxy.module: 7
 
 ---- 交集冲突（只报告，处置见 conf 优先级与 me.list 覆盖） ----
-### REJECT ∩ DIRECT（按模块顺序将以 REJECT 拦截，预期为国内广告统计域名）: 274 条
+### REJECT ∩ DIRECT（按模块顺序将以 REJECT 拦截，预期为国内广告统计域名）: 273 条
     - 003store.com
     - 165tchuang.com
     - 1l1.cc
