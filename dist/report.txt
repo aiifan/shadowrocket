@@ -3,10 +3,10 @@
 说明: 本文件不含时间戳，上游无变化时重复构建逐字节相同。
 
 ---- 产物清单 ----
-direct.module          bucket     OK        109458
-    v2fly     域名=0 规则=109432 丢弃关键词=0 跳过=57
+direct.module          bucket     OK        108779
+    v2fly     域名=0 规则=108753 丢弃关键词=0 跳过=57
         https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/direct-list.txt
-        sha1 a5637229764a
+        sha1 a6ecd6344fc0
     v2fly     域名=0 规则=165 丢弃关键词=0 跳过=0
         https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/apple-cn.txt
         sha1 f7857c840792
@@ -48,10 +48,10 @@ proxy.module           bucket     OK         28646
         sha1 76d13e39d5be
     手工规则 0 条（源: build/buckets/proxy.py）
 
-reject.module          bucket     OK        203289
-    adguard   域名=201353 规则=0 丢弃关键词=0 跳过=2228
+reject.module          bucket     OK        203681
+    adguard   域名=201750 规则=0 丢弃关键词=0 跳过=2230
         https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_15_DnsFilter/filter.txt
-        sha1 c5f56c9a63d4
+        sha1 c6f5b6f847b6
     plain     域名=3579 规则=0 丢弃关键词=0 跳过=0
         https://pgl.yoyo.org/adservers/serverlist.php?hostformat=nohtml&showintro=0
         sha1 0794a70ae246
@@ -63,16 +63,18 @@ main.conf              conf       OK            72
     proxy.module: 7
 
 ---- 交集冲突（只报告，处置见 conf 优先级与 me.list 覆盖） ----
-### REJECT ∩ DIRECT（按模块顺序将以 REJECT 拦截，预期为国内广告统计域名）: 273 条
+### REJECT ∩ DIRECT（按模块顺序将以 REJECT 拦截，预期为国内广告统计域名）: 277 条
     - 003store.com
     - 165tchuang.com
     - 1l1.cc
+    - 1o057bolbb.com
     - 25662zubo23739.com
     - 2mdn-cn.net
     - 2mdn.net
     - 3337723.com
     - 360ads.com
     - 365dmp.com
+    - 37rk0rihje.com
     - 39jz.com
     - 3p8801.co
     - 50bang.org
@@ -112,8 +114,6 @@ main.conf              conf       OK            72
     - aiwanma99.com
     - aizhantj.com
     - alimama.com
-    - allyes.com
-    - app-analytics-services.com
     ...（仅列前 50）
 
 ### REJECT ∩ PROXY（将对代理域名生效拦截，预期为国外广告域名）: 123 条
@@ -169,7 +169,7 @@ main.conf              conf       OK            72
     - fapcat.com
     ...（仅列前 50）
 
-### DIRECT ∩ PROXY（两边都收录，direct 模块在前为先；预期为灰色双收录）: 158 条
+### DIRECT ∩ PROXY（两边都收录，direct 模块在前为先；预期为灰色双收录）: 154 条
     - 265.com
     - 2mdn-cn.net
     - 2mdn.net
@@ -192,7 +192,6 @@ main.conf              conf       OK            72
     - avail.googleflights.net
     - avstar4.com
     - beatsbydre.com
-    - bilinovel.com
     - binancezh.kim
     - binancezh.link
     - calgoncarbon-china.com
@@ -220,6 +219,7 @@ main.conf              conf       OK            72
     - futustatic.com
     - fututrade.com
     - fututrustee.com
+    - galaxyappstore.com
     ...（仅列前 50）
 
 规则数区间防线、URL 方案等见 build/config.py；小火箭导入步骤见 dist/main.conf 头部注释。
