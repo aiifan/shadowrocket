@@ -21,10 +21,10 @@ ios.module             bucket     OK             5
 me.module              bucket     OK             3
     源: build/buckets/me.py（透传桶，无上游）
 
-proxy.module           bucket     OK         28646
-    v2fly     域名=0 规则=27232 丢弃关键词=0 跳过=224
+proxy.module           bucket     OK         28645
+    v2fly     域名=0 规则=27231 丢弃关键词=0 跳过=224
         https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/proxy-list.txt
-        sha1 bd9531e44ddf
+        sha1 f40bef38cf33
     surge     域名=0 规则=34 丢弃关键词=1 跳过=0
         https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/OpenAI/OpenAI.list
         sha1 1d0d434939f0
@@ -48,13 +48,13 @@ proxy.module           bucket     OK         28646
         sha1 76d13e39d5be
     手工规则 0 条（源: build/buckets/proxy.py）
 
-reject.module          bucket     OK        203681
-    adguard   域名=201750 规则=0 丢弃关键词=0 跳过=2230
+reject.module          bucket     OK        204089
+    adguard   域名=202158 规则=0 丢弃关键词=0 跳过=2230
         https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_15_DnsFilter/filter.txt
-        sha1 c6f5b6f847b6
-    plain     域名=3579 规则=0 丢弃关键词=0 跳过=0
+        sha1 3194464a4bd0
+    plain     域名=3581 规则=0 丢弃关键词=0 跳过=0
         https://pgl.yoyo.org/adservers/serverlist.php?hostformat=nohtml&showintro=0
-        sha1 0794a70ae246
+        sha1 a69d838580d4
     手工规则 0 条（源: build/buckets/reject.py）
 
 main.conf              conf       OK            72
@@ -169,7 +169,7 @@ main.conf              conf       OK            72
     - fapcat.com
     ...（仅列前 50）
 
-### DIRECT ∩ PROXY（两边都收录，direct 模块在前为先；预期为灰色双收录）: 154 条
+### DIRECT ∩ PROXY（两边都收录，direct 模块在前为先；预期为灰色双收录）: 156 条
     - 265.com
     - 2mdn-cn.net
     - 2mdn.net
