@@ -1,5 +1,5 @@
 #!name=代理
-#!desc=自动聚合 | 策略 PROXY | 规则 28646 条 | 更新 2026-12-12 | 明细见 dist/report.txt
+#!desc=自动聚合 | 策略 PROXY | 规则 28653 条 | 更新 2026-12-13 | 明细见 dist/report.txt
 #!category=分流
 
 [Rule]
@@ -32,7 +32,11 @@ DOMAIN,adobeereg.com,PROXY
 DOMAIN,afa7f374f51cc8991.awsglobalaccelerator.com,PROXY
 DOMAIN,agb9r0ad.qllfkl.com,PROXY
 DOMAIN,ai.google.dev,PROXY
+DOMAIN,aicode.clients.google.com,PROXY
+DOMAIN,aicode.clients6.google.com,PROXY
+DOMAIN,alkalicore-pa.clients.google.com,PROXY
 DOMAIN,alkalicore-pa.clients6.google.com,PROXY
+DOMAIN,alkalimakersuite-pa.clients.google.com,PROXY
 DOMAIN,alkalimakersuite-pa.clients6.google.com,PROXY
 DOMAIN,alt1-mtalk.google.com,PROXY
 DOMAIN,alt2-mtalk.google.com,PROXY
@@ -48,6 +52,7 @@ DOMAIN,angle.com.tw,PROXY
 DOMAIN,anime-rule34-world.b-cdn.net,PROXY
 DOMAIN,antigravity-pa.googleapis.com,PROXY
 DOMAIN,antigravity.googleapis.com,PROXY
+DOMAIN,antigravity.static.usercontent.goog,PROXY
 DOMAIN,aod-pod-uk-live.akamaized.net,PROXY
 DOMAIN,api-p.videomarket.jp,PROXY
 DOMAIN,api.imem.app,PROXY
@@ -674,6 +679,7 @@ DOMAIN,vscode.blob.core.windows.net,PROXY
 DOMAIN,vscode.search.windows.net,PROXY
 DOMAIN,vsmarketplacebadge.apphb.com,PROXY
 DOMAIN,wb-agora-hydra-file-storage-k1.s3.amazonaws.com,PROXY
+DOMAIN,webchannel-alkalimakersuite-pa.clients.google.com,PROXY
 DOMAIN,webchannel-alkalimakersuite-pa.clients6.google.com,PROXY
 DOMAIN,weblive-hamivideo.cdn.hinet.net,PROXY
 DOMAIN,weblivea-hamivideo.cdn.hinet.net,PROXY
@@ -20218,6 +20224,7 @@ DOMAIN-SUFFIX,qwant.fr,PROXY
 DOMAIN-SUFFIX,qwant.it,PROXY
 DOMAIN-SUFFIX,qwapi.com,PROXY
 DOMAIN-SUFFIX,qwen.ai,PROXY
+DOMAIN-SUFFIX,qwen.com,PROXY
 DOMAIN-SUFFIX,qwenlm.ai,PROXY
 DOMAIN-SUFFIX,qysg.cc,PROXY
 DOMAIN-SUFFIX,qysg7.buzz,PROXY
