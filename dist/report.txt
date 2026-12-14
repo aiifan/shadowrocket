@@ -3,10 +3,10 @@
 说明: 本文件不含时间戳，上游无变化时重复构建逐字节相同。
 
 ---- 产物清单 ----
-direct.module          bucket     OK        108622
-    v2fly     域名=0 规则=108596 丢弃关键词=0 跳过=57
+direct.module          bucket     OK        108584
+    v2fly     域名=0 规则=108558 丢弃关键词=0 跳过=57
         https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/direct-list.txt
-        sha1 5dc379d872fa
+        sha1 d21dc507eecb
     v2fly     域名=0 规则=165 丢弃关键词=0 跳过=0
         https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/apple-cn.txt
         sha1 f7857c840792
@@ -48,13 +48,13 @@ proxy.module           bucket     OK         28653
         sha1 76d13e39d5be
     手工规则 0 条（源: build/buckets/proxy.py）
 
-reject.module          bucket     OK        205147
-    adguard   域名=203220 规则=0 丢弃关键词=0 跳过=2231
+reject.module          bucket     OK        207003
+    adguard   域名=205070 规则=0 丢弃关键词=0 跳过=2231
         https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_15_DnsFilter/filter.txt
-        sha1 f9c89ccbbb48
-    plain     域名=3575 规则=0 丢弃关键词=0 跳过=0
+        sha1 e6c96f72d009
+    plain     域名=3582 规则=0 丢弃关键词=0 跳过=0
         https://pgl.yoyo.org/adservers/serverlist.php?hostformat=nohtml&showintro=0
-        sha1 aec43338d099
+        sha1 c73965ff6089
     手工规则 0 条（源: build/buckets/reject.py）
 
 main.conf              conf       OK            72
