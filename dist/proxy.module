@@ -1,5 +1,5 @@
 #!name=代理
-#!desc=自动聚合 | 策略 PROXY | 规则 28653 条 | 更新 2026-12-14 | 明细见 dist/report.txt
+#!desc=自动聚合 | 策略 PROXY | 规则 28656 条 | 更新 2026-12-15 | 明细见 dist/report.txt
 #!category=分流
 
 [Rule]
@@ -2121,6 +2121,7 @@ DOMAIN-SUFFIX,alexa.com,PROXY
 DOMAIN-SUFFIX,alexanderstreet.com,PROXY
 DOMAIN-SUFFIX,alfa.me,PROXY
 DOMAIN-SUFFIX,alfabank.ru,PROXY
+DOMAIN-SUFFIX,alfabank.sale,PROXY
 DOMAIN-SUFFIX,alfabank.st,PROXY
 DOMAIN-SUFFIX,alfadirect.ru,PROXY
 DOMAIN-SUFFIX,alfera.com.hk,PROXY
@@ -22837,6 +22838,7 @@ DOMAIN-SUFFIX,t-msedge.net,PROXY
 DOMAIN-SUFFIX,t-ofp.ru,PROXY
 DOMAIN-SUFFIX,t-pulse.ru,PROXY
 DOMAIN-SUFFIX,t-splines.com,PROXY
+DOMAIN-SUFFIX,t-static-wv.ru,PROXY
 DOMAIN-SUFFIX,t-static.ru,PROXY
 DOMAIN-SUFFIX,t-stekovka.ru,PROXY
 DOMAIN-SUFFIX,t-tech.dev,PROXY
@@ -22948,6 +22950,7 @@ DOMAIN-SUFFIX,taylorandfrancis.com,PROXY
 DOMAIN-SUFFIX,taylorfrancis.com,PROXY
 DOMAIN-SUFFIX,tb-esim.ru,PROXY
 DOMAIN-SUFFIX,tb.pro,PROXY
+DOMAIN-SUFFIX,tb.ru,PROXY
 DOMAIN-SUFFIX,tbank-online.com,PROXY
 DOMAIN-SUFFIX,tbank.ru,PROXY
 DOMAIN-SUFFIX,tbcollege.org,PROXY

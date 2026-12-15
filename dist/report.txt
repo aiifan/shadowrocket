@@ -21,10 +21,10 @@ ios.module             bucket     OK             5
 me.module              bucket     OK             3
     源: build/buckets/me.py（透传桶，无上游）
 
-proxy.module           bucket     OK         28653
-    v2fly     域名=0 规则=27239 丢弃关键词=0 跳过=224
+proxy.module           bucket     OK         28656
+    v2fly     域名=0 规则=27242 丢弃关键词=0 跳过=224
         https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/proxy-list.txt
-        sha1 14fe2f663864
+        sha1 7fb7ff016cf9
     surge     域名=0 规则=34 丢弃关键词=1 跳过=0
         https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/OpenAI/OpenAI.list
         sha1 1d0d434939f0
@@ -48,10 +48,10 @@ proxy.module           bucket     OK         28653
         sha1 76d13e39d5be
     手工规则 0 条（源: build/buckets/proxy.py）
 
-reject.module          bucket     OK        207003
-    adguard   域名=205070 规则=0 丢弃关键词=0 跳过=2231
+reject.module          bucket     OK        207414
+    adguard   域名=205481 规则=0 丢弃关键词=0 跳过=2231
         https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_15_DnsFilter/filter.txt
-        sha1 e6c96f72d009
+        sha1 638f5cfded49
     plain     域名=3582 规则=0 丢弃关键词=0 跳过=0
         https://pgl.yoyo.org/adservers/serverlist.php?hostformat=nohtml&showintro=0
         sha1 c73965ff6089
