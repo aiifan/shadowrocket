@@ -3,10 +3,10 @@
 说明: 本文件不含时间戳，上游无变化时重复构建逐字节相同。
 
 ---- 产物清单 ----
-direct.module          bucket     OK        108584
-    v2fly     域名=0 规则=108558 丢弃关键词=0 跳过=57
+direct.module          bucket     OK        108540
+    v2fly     域名=0 规则=108514 丢弃关键词=0 跳过=56
         https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/direct-list.txt
-        sha1 d21dc507eecb
+        sha1 bc0885ad31ea
     v2fly     域名=0 规则=165 丢弃关键词=0 跳过=0
         https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/apple-cn.txt
         sha1 f7857c840792
@@ -21,10 +21,10 @@ ios.module             bucket     OK             5
 me.module              bucket     OK             3
     源: build/buckets/me.py（透传桶，无上游）
 
-proxy.module           bucket     OK         28656
-    v2fly     域名=0 规则=27242 丢弃关键词=0 跳过=224
+proxy.module           bucket     OK         28663
+    v2fly     域名=0 规则=27249 丢弃关键词=0 跳过=224
         https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/proxy-list.txt
-        sha1 7fb7ff016cf9
+        sha1 ac35b2573158
     surge     域名=0 规则=34 丢弃关键词=1 跳过=0
         https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/OpenAI/OpenAI.list
         sha1 1d0d434939f0
@@ -48,10 +48,10 @@ proxy.module           bucket     OK         28656
         sha1 76d13e39d5be
     手工规则 0 条（源: build/buckets/proxy.py）
 
-reject.module          bucket     OK        207414
-    adguard   域名=205481 规则=0 丢弃关键词=0 跳过=2231
+reject.module          bucket     OK        207649
+    adguard   域名=205716 规则=0 丢弃关键词=0 跳过=2231
         https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_15_DnsFilter/filter.txt
-        sha1 638f5cfded49
+        sha1 d91fc2ab58a2
     plain     域名=3582 规则=0 丢弃关键词=0 跳过=0
         https://pgl.yoyo.org/adservers/serverlist.php?hostformat=nohtml&showintro=0
         sha1 c73965ff6089
