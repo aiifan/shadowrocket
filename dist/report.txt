@@ -3,10 +3,10 @@
 说明: 本文件不含时间戳，上游无变化时重复构建逐字节相同。
 
 ---- 产物清单 ----
-direct.module          bucket     OK        108629
-    v2fly     域名=0 规则=108603 丢弃关键词=0 跳过=56
+direct.module          bucket     OK        108462
+    v2fly     域名=0 规则=108273 丢弃关键词=0 跳过=52
         https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/direct-list.txt
-        sha1 c38fba897e24
+        sha1 2fd0cbc85573
     v2fly     域名=0 规则=165 丢弃关键词=0 跳过=0
         https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/apple-cn.txt
         sha1 f7857c840792
@@ -21,10 +21,10 @@ ios.module             bucket     OK             5
 me.module              bucket     OK             3
     源: build/buckets/me.py（透传桶，无上游）
 
-proxy.module           bucket     OK         28663
-    v2fly     域名=0 规则=27249 丢弃关键词=0 跳过=224
+proxy.module           bucket     OK         28204
+    v2fly     域名=0 规则=26784 丢弃关键词=0 跳过=224
         https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/proxy-list.txt
-        sha1 ac35b2573158
+        sha1 dc99dc84c3f6
     surge     域名=0 规则=34 丢弃关键词=1 跳过=0
         https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/OpenAI/OpenAI.list
         sha1 1d0d434939f0
@@ -48,13 +48,13 @@ proxy.module           bucket     OK         28663
         sha1 76d13e39d5be
     手工规则 0 条（源: build/buckets/proxy.py）
 
-reject.module          bucket     OK        207969
-    adguard   域名=206037 规则=0 丢弃关键词=0 跳过=2231
+reject.module          bucket     OK        208368
+    adguard   域名=206433 规则=0 丢弃关键词=0 跳过=2231
         https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_15_DnsFilter/filter.txt
-        sha1 4c92fc5ed557
-    plain     域名=3581 规则=0 丢弃关键词=0 跳过=0
+        sha1 7309d94f7902
+    plain     域名=3585 规则=0 丢弃关键词=0 跳过=0
         https://pgl.yoyo.org/adservers/serverlist.php?hostformat=nohtml&showintro=0
-        sha1 6bd4febaca82
+        sha1 31b4e329660f
     手工规则 0 条（源: build/buckets/reject.py）
 
 main.conf              conf       OK            72
@@ -63,19 +63,16 @@ main.conf              conf       OK            72
     proxy.module: 7
 
 ---- 交集冲突（只报告，处置见 conf 优先级与 me.list 覆盖） ----
-### REJECT ∩ DIRECT（按模块顺序将以 REJECT 拦截，预期为国内广告统计域名）: 275 条
+### REJECT ∩ DIRECT（按模块顺序将以 REJECT 拦截，预期为国内广告统计域名）: 249 条
     - 003store.com
     - 165tchuang.com
     - 1l1.cc
     - 1o057bolbb.com
     - 25662zubo23739.com
-    - 2mdn-cn.net
-    - 2mdn.net
     - 3337723.com
     - 360ads.com
     - 365dmp.com
     - 37rk0rihje.com
-    - 39jz.com
     - 3p8801.co
     - 50bang.org
     - 51.la
@@ -99,9 +96,7 @@ main.conf              conf       OK            72
     - acobt.tech
     - ad7.com
     - adkwai.com
-    - admob-cn.com
     - adsame.com
-    - adservice.google.com
     - adsmogo.com
     - adsmogo.mobi
     - adsmogo.net
@@ -114,26 +109,49 @@ main.conf              conf       OK            72
     - aiwanma99.com
     - aizhantj.com
     - alimama.com
+    - allyes.com
+    - baifendian.com
+    - beizi.biz
+    - btrace.qq.com
+    - btrbdf.com
     ...（仅列前 50）
 
-### REJECT ∩ PROXY（将对代理域名生效拦截，预期为国外广告域名）: 123 条
+### REJECT ∩ PROXY（将对代理域名生效拦截，预期为国外广告域名）: 179 条
     - 0emm.com
+    - 1l-hit.mail.ru
+    - 1l-hit.vkplay.ru
     - 2mdn-cn.net
     - 2mdn.net
     - 2o7.net
     - 52av.be
     - addthis.com
     - addthisedge.com
+    - adeventtracker.spotify.com
+    - adfstat.yandex.ru
     - admeld.com
     - admob-cn.com
     - admob.com
     - adobetag.com
+    - ads-img.mozilla.org
+    - ads-pixiv.net
     - ads-twitter.com
+    - ads.icq.com
+    - ads.mozilla.org
+    - adsdk.yandex.ru
+    - adsensecustomsearchads.com
     - adult3dcomics.com
     - adultblogtoplist.com
     - akstat.io
+    - alt-r.my.com
+    - amazon-adsystem.com
+    - amc.yandex.ru
+    - an.mail.ru
+    - analytics.google.com
+    - analytics.mobile.yandex.net
+    - app-ads-services.com
     - app-analytics-services.com
     - app-measurement.com
+    - apptracer.ru
     - apture.com
     - area51.to
     - asextube.net
@@ -142,69 +160,35 @@ main.conf              conf       OK            72
     - bbc-reporting-api.app
     - bimbim.com
     - bizographics.com
+    - bluekai.com
     - bluffyporn.com
     - bronto.com
     - browser-intake-datadoghq.com
+    - browser.events.data.msn.cn
     - cambaddies.com
     - camonster.com
-    - camsoda1.com
-    - clck.ru
-    - click-url.com
-    - clickserve.cc-dt.com
-    - cloudflareinsights.com
-    - conviva.com
-    - copilot-telemetry.githubusercontent.com
-    - crashlytics.com
-    - cs.co
-    - digitaldesire.com
-    - dirty.games
-    - dobbyporn.com
-    - doubleclick-cn.net
-    - doubleclick.net
-    - ebayadvertising.com
-    - ebayclassifiedsgroup.com
-    - ebayrtm.com
-    - erogazopple.com
-    - events.statsigapi.net
-    - fapcat.com
     ...（仅列前 50）
 
-### DIRECT ∩ PROXY（两边都收录，direct 模块在前为先；预期为灰色双收录）: 156 条
-    - 265.com
-    - 2mdn-cn.net
-    - 2mdn.net
+### DIRECT ∩ PROXY（两边都收录，direct 模块在前为先；预期为灰色双收录）: 107 条
     - 91cy.app
     - 99thz.com
     - aa77kk.com
     - acs.org
-    - admob-cn.com
     - age.tv
     - agedm.app
     - agefans.com
     - alibabacloud.com
     - alicloud.com
-    - app-analytics-services.com
-    - app-measurement-cn.com
-    - app-measurement.com
-    - apps5.oingo.com
     - as.mr
     - asmr.gay
-    - avail.googleflights.net
     - avstar4.com
-    - beatsbydre.com
     - binancezh.kim
     - binancezh.link
     - calgoncarbon-china.com
     - chinamule.com
-    - clickserve.cc-dt.com
-    - clickserver.googleads.com
     - cnpmjs.org
     - ctyun.online
     - cxacg.com
-    - dartsearch-cn.net
-    - developer.microsoft.com
-    - doubleclick-cn.net
-    - doubleclick.net
     - eilieili.cc
     - fi11.com
     - footseen.com
@@ -220,6 +204,22 @@ main.conf              conf       OK            72
     - fututrade.com
     - fututrustee.com
     - galaxyappstore.com
+    - genshinimpact.com
+    - hechaji.com
+    - honkaiimpact3.com
+    - honkaistarrail.com
+    - hotcoin.com
+    - hoyo.link
+    - hoyoverse.com
+    - hpstore-china.com
+    - hshsxkj.com
+    - huati.cc
+    - igkbroker.com
+    - inshotapp.com
+    - itigergrowth.com
+    - itigergrowtha.com
+    - itigerup.com
+    - jhxl.org
     ...（仅列前 50）
 
 规则数区间防线、URL 方案等见 build/config.py；小火箭导入步骤见 dist/main.conf 头部注释。
