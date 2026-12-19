@@ -3,10 +3,10 @@
 说明: 本文件不含时间戳，上游无变化时重复构建逐字节相同。
 
 ---- 产物清单 ----
-direct.module          bucket     OK        108462
-    v2fly     域名=0 规则=108273 丢弃关键词=0 跳过=52
+direct.module          bucket     OK        108434
+    v2fly     域名=0 规则=108245 丢弃关键词=0 跳过=52
         https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/direct-list.txt
-        sha1 2fd0cbc85573
+        sha1 d488be028ff5
     v2fly     域名=0 规则=165 丢弃关键词=0 跳过=0
         https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/apple-cn.txt
         sha1 f7857c840792
@@ -21,10 +21,10 @@ ios.module             bucket     OK             5
 me.module              bucket     OK             3
     源: build/buckets/me.py（透传桶，无上游）
 
-proxy.module           bucket     OK         28204
-    v2fly     域名=0 规则=26784 丢弃关键词=0 跳过=224
+proxy.module           bucket     OK         28205
+    v2fly     域名=0 规则=26785 丢弃关键词=0 跳过=224
         https://github.com/Loyalsoldier/v2ray-rules-dat/releases/latest/download/proxy-list.txt
-        sha1 dc99dc84c3f6
+        sha1 a54eeddcd2e0
     surge     域名=0 规则=34 丢弃关键词=1 跳过=0
         https://raw.githubusercontent.com/blackmatrix7/ios_rule_script/master/rule/Shadowrocket/OpenAI/OpenAI.list
         sha1 1d0d434939f0
@@ -48,13 +48,13 @@ proxy.module           bucket     OK         28204
         sha1 76d13e39d5be
     手工规则 0 条（源: build/buckets/proxy.py）
 
-reject.module          bucket     OK        208368
-    adguard   域名=206433 规则=0 丢弃关键词=0 跳过=2231
+reject.module          bucket     OK        208713
+    adguard   域名=206777 规则=0 丢弃关键词=0 跳过=2232
         https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_15_DnsFilter/filter.txt
-        sha1 7309d94f7902
-    plain     域名=3585 规则=0 丢弃关键词=0 跳过=0
+        sha1 26516e0f60b6
+    plain     域名=3580 规则=0 丢弃关键词=0 跳过=0
         https://pgl.yoyo.org/adservers/serverlist.php?hostformat=nohtml&showintro=0
-        sha1 31b4e329660f
+        sha1 d6767d0f0c50
     手工规则 0 条（源: build/buckets/reject.py）
 
 main.conf              conf       OK            72
