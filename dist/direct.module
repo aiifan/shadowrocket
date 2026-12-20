@@ -1,5 +1,5 @@
 #!name=国内直连
-#!desc=自动聚合 | 策略 DIRECT | 规则 108434 条 | 更新 2026-12-19 | 明细见 dist/report.txt
+#!desc=自动聚合 | 策略 DIRECT | 规则 108435 条 | 更新 2026-12-20 | 明细见 dist/report.txt
 #!category=分流
 
 [Rule]
@@ -33259,6 +33259,7 @@ DOMAIN-SUFFIX,flaredup.com,DIRECT
 DOMAIN-SUFFIX,flash8.net,DIRECT
 DOMAIN-SUFFIX,flash8f.com,DIRECT
 DOMAIN-SUFFIX,flashcat.cloud,DIRECT
+DOMAIN-SUFFIX,flashduty.com,DIRECT
 DOMAIN-SUFFIX,flashgame163.com,DIRECT
 DOMAIN-SUFFIX,flashgene.com,DIRECT
 DOMAIN-SUFFIX,flashkrypton.com,DIRECT
