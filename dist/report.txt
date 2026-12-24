@@ -48,10 +48,10 @@ proxy.module           bucket     OK         28249
         sha1 76d13e39d5be
     手工规则 0 条（源: build/buckets/proxy.py）
 
-reject.module          bucket     OK        210176
-    adguard   域名=208241 规则=0 丢弃关键词=0 跳过=2233
+reject.module          bucket     OK        210179
+    adguard   域名=208244 规则=0 丢弃关键词=0 跳过=2233
         https://raw.githubusercontent.com/AdguardTeam/FiltersRegistry/master/filters/filter_15_DnsFilter/filter.txt
-        sha1 1eb8ce6612d8
+        sha1 a40d7c662936
     plain     域名=3580 规则=0 丢弃关键词=0 跳过=0
         https://pgl.yoyo.org/adservers/serverlist.php?hostformat=nohtml&showintro=0
         sha1 d6767d0f0c50
@@ -63,7 +63,7 @@ main.conf              conf       OK            72
     proxy.module: 7
 
 ---- 交集冲突（只报告，处置见 conf 优先级与 me.list 覆盖） ----
-### REJECT ∩ DIRECT（按模块顺序将以 REJECT 拦截，预期为国内广告统计域名）: 246 条
+### REJECT ∩ DIRECT（按模块顺序将以 REJECT 拦截，预期为国内广告统计域名）: 235 条
     - 003store.com
     - 165tchuang.com
     - 1l1.cc
@@ -82,7 +82,6 @@ main.conf              conf       OK            72
     - 57573zubo36833.com
     - 595image.com
     - 5enhjla7z.com
-    - 5hffr1p22j.com
     - 609999.xyz
     - 644446.com
     - 68287zubo85737.com
@@ -92,7 +91,6 @@ main.conf              conf       OK            72
     - 8k69vb6421.com
     - 93692zubo66936.com
     - 96382zubo66756.com
-    - a4xvv2g18l.com
     - acobt.tech
     - ad7.com
     - adkwai.com
@@ -114,6 +112,8 @@ main.conf              conf       OK            72
     - beizi.biz
     - btrace.qq.com
     - btrbdf.com
+    - bxtag.com
+    - caomeixz7.xyz
     ...（仅列前 50）
 
 ### REJECT ∩ PROXY（将对代理域名生效拦截，预期为国外广告域名）: 180 条
